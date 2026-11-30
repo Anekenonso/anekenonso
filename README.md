@@ -17,7 +17,7 @@
 
 ## The problem I work on
 
-Agents are easy to demo and hard to trust. The moment an AI system touches payments, contracts, or transactions, you need answers to four questions: **what is it allowed to spend, how do you settle without leaking amounts, did it actually deliver, and can you audit why?**
+Agents are easy to demo and hard to trust. The moment an AI system touches payments, contracts, or transactions, you need answers to three questions: **what is it allowed to spend, how do you settle without leaking amounts, and did it actually deliver?**
 
 I build one layer for each.
 
@@ -28,11 +28,9 @@ I build one layer for each.
 | **Spend** | What is this agent allowed to do with money? | [AgentVault](https://github.com/Anekenonso/AgentVault): spending policy enforced on-chain in a Soroban contract, not in a prompt · [Live demo](https://agent-vault-bay.vercel.app) |
 | **Shield** | How do you settle without leaking amounts? | [Sod Pay](https://github.com/Anekenonso/Sod-Pay): private payment links on Tari Ootle where amounts stay confidential until mutual reveal and a claim badge unlocks funds · [Live demo](https://sod-pay.vercel.app) |
 | **Verify** | Did the work actually get delivered? | [veris](https://github.com/Anekenonso/veris): AI verification of deliverables, tied to on-chain settlement and a permanent delivery reputation · [Live demo](https://veris-eosin.vercel.app/) |
-| **Audit** | Why did this transaction go wrong? | [ExceptionLineage](https://github.com/Anekenonso/ExceptionLineage): traces contracts, amendments, SOWs, approvals, and invoices into evidence-backed explanations · [Live demo](https://exception-lineage.vercel.app) |
 
 ## Also shipped
 
-- **[Trade Journal](https://github.com/Anekenonso/Trade-Journal-With-Ease)**: turns trading screenshots into structured Excel journals ([Live demo](https://trading-journal-with-ease.vercel.app)).
 - **[Job-Getter](https://github.com/Anekenonso/Job-Getter)**: reads a CV and returns ranked remote job matches ([Live demo](https://ai-jobgetter.vercel.app/)).
 
 ## Open source
