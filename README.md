@@ -1,7 +1,7 @@
 <h1 align="center">Kenneth Okenwa</h1>
 
 <p align="center">
-  <b>Software engineer building AI agents that can be trusted with money.</b><br/>
+  <b>Software engineer building AI agents that can be trusted with money</b><br/>
   <sub>Agentic systems · fintech · on-chain settlement · Nigeria · open to remote roles</sub>
 </p>
 
@@ -15,50 +15,56 @@
 
 ---
 
-## The problem I work on
+## Where the trust boundary sits
 
-Agents are easy to demo and hard to trust. The moment an AI system touches payments, contracts, or transactions, you need answers to three questions: **what is it allowed to spend, how do you settle without leaking amounts, and did it actually deliver?**
+Prompt instructions are not security controls. When an AI agent touches payments, escrow, or governance, the model should propose actions while deterministic code holds the keys and enforces the rules.
 
-I build one layer for each.
+```text
+Agent proposes action  ──▶  Deterministic contract / validator  ──▶  On-chain settlement
+   (ambiguity)                 (hard caps, proofs, checks)            (finality & audit)
+```
 
-## The trust stack
+I build the layers that sit between an agent and a wallet:
 
-| Layer | Question it answers | Project |
-|---|---|---|
-| **Spend** | What is this agent allowed to do with money? | [AgentVault](https://github.com/Anekenonso/AgentVault): spending policy enforced on-chain in a Soroban contract, not in a prompt · [Live demo](https://agent-vault-bay.vercel.app) |
-| **Shield** | How do you settle without leaking amounts? | [Sod Pay](https://github.com/Anekenonso/Sod-Pay): private payment links on Tari Ootle where amounts stay confidential until mutual reveal and a claim badge unlocks funds · [Live demo](https://sod-pay.vercel.app) |
-| **Verify** | Did the work actually get delivered? | [veris](https://github.com/Anekenonso/veris): AI verification of deliverables, tied to on-chain settlement and a permanent delivery reputation · [Live demo](https://veris-eosin.vercel.app/) |
+| Layer | Question it answers | System | Live |
+|---|---|---|---|
+| **Spend** | What is this agent allowed to do with funds | **[AgentVault](https://github.com/Anekenonso/AgentVault)** — holds zero funds in agent session keys; enforces hard spend caps and merchant allowlists inside a Stellar Soroban contract | [Demo](https://agent-vault-bay.vercel.app) |
+| **Shield** | How do you settle without broadcasting amounts | **[Sod Pay](https://github.com/Anekenonso/Sod-Pay)** — private payment links on Tari Ootle where amounts stay in confidential vaults until mutual reveal and a claim badge releases funds | [Demo](https://sod-pay.vercel.app) |
+| **Verify** | Did the work meet acceptance criteria before payout | **[veris](https://github.com/Anekenonso/veris)** — evaluates deliverables against milestone criteria, releases escrowed Circle USDC on Arc, and mints signed delivery reputation | [Demo](https://veris-eosin.vercel.app/) |
 
-## Also shipped
-
-- **[Job-Getter](https://github.com/Anekenonso/Job-Getter)**: reads a CV and returns ranked remote job matches ([Live demo](https://ai-jobgetter.vercel.app/)).
-
-## Open source
-
-I contribute to the tools I build on. A few merged pull requests:
-
-- [`Smartdevs17/stellarlend`](https://github.com/Smartdevs17/stellarlend): implemented cross-pool collateral migration with deferred interest in Soroban lending contracts ([#1837](https://github.com/Smartdevs17/stellarlend/pull/1837))
-- [`StellarDevHub/Web3-Student-Lab`](https://github.com/StellarDevHub/Web3-Student-Lab): implemented dynamic liquidation bonding curve and bad debt socialization ([#1992](https://github.com/StellarDevHub/Web3-Student-Lab/pull/1992))
-- [`StellarDevHub/soroban-playground`](https://github.com/StellarDevHub/soroban-playground): fixed test compiler errors and integrated host diagnostic logging ([#2143](https://github.com/StellarDevHub/soroban-playground/pull/2143))
-- [`NFTopia-Foundation/nftopia-stellar`](https://github.com/NFTopia-Foundation/nftopia-stellar): wired single-entry dead-letter queue retry action ([#776](https://github.com/NFTopia-Foundation/nftopia-stellar/pull/776))
-- [`limitlessprojects/Go-Hybrid`](https://github.com/limitlessprojects/Go-Hybrid): fixed ownership and sendability compiler check bypasses in wrapped move expressions ([#374](https://github.com/limitlessprojects/Go-Hybrid/pull/374))
-
-[See all my merged PRs](https://github.com/pulls?q=is%3Apr+author%3AAnekenonso+is%3Amerged)
+---
 
 ## Right now
 
-- Building **[CallScope](https://github.com/Anekenonso/CallScope)**: a calldata ledger and security examiner for DAO proposals on Ethereum and Base ([Live demo](https://callscope-five.vercel.app)).
-- Looking for remote software engineering roles where AI is part of how the product is built.
+- **[CallScope](https://github.com/Anekenonso/CallScope)** — decodes raw Ethereum and Base DAO governance calldata into human-readable actions, flags privilege escalation, and pairs deterministic checks with adversarial AI reviews ([Demo](https://callscope-five.vercel.app))
+- **[Job-Getter](https://github.com/Anekenonso/Job-Getter)** — parses a CV in memory without storing user profiles and ranks remote roles by skills, seniority, and work eligibility ([Demo](https://ai-jobgetter.vercel.app/))
+- **Open to remote software engineering roles** where AI is part of how the product is built
 
-## How I work
+---
 
-- **Constraints live in code, not prompts.** If a rule matters, it's enforced where the agent can't talk its way around it.
-- **Evidence over claims.** Every output should be traceable to the inputs that produced it.
-- **Ship, then harden.** Demo first, then attack it myself before anyone else does.
+## Open source
 
-## Get in touch
+Merged pull requests to external repositories in the Stellar/Soroban and systems ecosystem:
 
-<p>
+- [`Smartdevs17/stellarlend`](https://github.com/Smartdevs17/stellarlend) — Cross-pool collateral migration with deferred interest in Soroban lending contracts ([#1837](https://github.com/Smartdevs17/stellarlend/pull/1837))
+- [`StellarDevHub/Web3-Student-Lab`](https://github.com/StellarDevHub/Web3-Student-Lab) — Dynamic liquidation bonding curve and bad-debt socialization in smart contracts ([#1992](https://github.com/StellarDevHub/Web3-Student-Lab/pull/1992))
+- [`StellarDevHub/soroban-playground`](https://github.com/StellarDevHub/soroban-playground) — Fixed test compiler errors and integrated host diagnostic logging in the browser Soroban IDE ([#2143](https://github.com/StellarDevHub/soroban-playground/pull/2143))
+- [`NFTopia-Foundation/nftopia-stellar`](https://github.com/NFTopia-Foundation/nftopia-stellar) — Wired single-entry dead-letter queue retry action in the Stellar/Soroban admin ([#776](https://github.com/NFTopia-Foundation/nftopia-stellar/pull/776))
+- [`limitlessprojects/Go-Hybrid`](https://github.com/limitlessprojects/Go-Hybrid) — Closed ownership and sendability compiler check bypasses in wrapped move expressions ([#374](https://github.com/limitlessprojects/Go-Hybrid/pull/374))
+
+[Browse all merged PRs](https://github.com/pulls?q=is%3Apr+author%3AAnekenonso+is%3Amerged)
+
+---
+
+## Engineering principles
+
+- **Constraints live in code, not prompts** — if a rule matters, enforce it where the model cannot talk its way around it.
+- **Evidence over assertions** — every determination, payout, or score should trace back to the inputs and contracts that produced it.
+- **Ship, then try to break it** — put a live demo in production, then run adversarial checks before anyone else does.
+
+---
+
+<p align="center">
   <a href="https://www.linkedin.com/in/okenwa-kenneth-nonso"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/symplyKen"><img src="https://img.shields.io/badge/@symplyKen-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://drive.google.com/file/d/1H-2GwiTP2b2p-4V8PSK-W1RriqiPH2LU/view?usp=sharing"><img src="https://img.shields.io/badge/Download_CV-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"/></a>
