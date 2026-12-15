@@ -1,101 +1,81 @@
 # Hi, I'm Kenneth Okenwa
 
-### Software Engineer · AI Agents · Fintech · On-Chain Settlement
+### Software engineer building AI agents that can be trusted with money
+**Fintech · agentic systems · on-chain settlement**
 
-I build AI agents that can be trusted with money — pairing LLM reasoning with deterministic smart contracts, confidential payment rails, and verifiable settlement.
+AI agents are getting wallets. Most have no brakes. I build the brakes:
+deterministic guardrails around money movement — spend caps, allowlists,
+kill switches, and verification before funds release. The LLM proposes.
+Code decides.
 
-- **24 merged pull requests** to external open-source repositories across Stellar/Soroban DeFi, developer tooling, and systems ([see all](https://github.com/pulls?q=is%3Apr+author%3AAnekenonso+is%3Amerged+-user%3AAnekenonso))
-- **3-layer trust stack** shipped end to end: `AgentVault` for on-chain spend limits, `Sod Pay` for private settlement, and `veris` for deliverable verification
-- **Open to remote software engineering roles** where AI is part of how the product is built, based in Nigeria
-
----
-
-## Featured Projects
-
-### [AgentVault](https://github.com/Anekenonso/AgentVault) · Rust (Soroban), TypeScript, Next.js, Vitest
-Policy-enforced spending vault for autonomous AI agents on Stellar Soroban (**Spend** layer). [Live demo](https://agent-vault-bay.vercel.app)
-- Decouples intelligence from authority: agent session keys hold zero funds and can only propose payments
-- Smart contract auto-executes transfers strictly within hard on-chain caps to allowlisted merchants, routing anything else to a human-in-the-loop pending queue with an emergency kill-switch
-- Verified with Rust contract tests, TypeScript bindings, red-team scripts, and 17 testnet transactions
-
-### [Sod Pay](https://github.com/Anekenonso/Sod-Pay) · Rust (Tari Ootle WASM), TypeScript, Next.js, Vitest
-Non-custodial private payment links on Tari Ootle where amounts stay confidential until mutual reveal (**Shield** layer). [Live demo](https://sod-pay.vercel.app)
-- Locks payment amounts inside zero-knowledge confidential vaults, shielded from public block explorers
-- Mints a sovereign non-fungible Claim Badge to the creator so only the rightful recipient can unlock funds, requiring mutual approval to reveal amounts for accounting or audit
-- Includes a deployed Tari mainnet template and unit test suite
-
-### [veris](https://github.com/Anekenonso/veris) · Solidity, TypeScript, Next.js, Circle USDC, Groq
-Autonomous milestone escrow and cryptographic delivery reputation on Arc Testnet (**Verify** layer). [Live demo](https://veris-eosin.vercel.app/)
-- Evaluates submitted deliverables against original acceptance criteria before releasing escrowed Circle USDC
-- Mints signed delivery reputation events on-chain so future agents and protocols can hire on verifiable delivery history
-
-### [CallScope](https://github.com/Anekenonso/CallScope) · TypeScript, React, Viem, Vitest
-Calldata ledger and security examiner for DAO governance proposals on Ethereum and Base. [Live demo](https://callscope-five.vercel.app)
-- Decodes raw executable Governor payloads into human-readable actions and flags privilege escalation (`grantRole`, `transferOwnership`, proxy upgrades)
-- Keeps the deterministic analysis engine authoritative so parallel adversarial AI reviews (OpenServ SERV and Dolphin) cannot alter verified on-chain facts or downgrade security findings
-
-### [Job-Getter](https://github.com/Anekenonso/Job-Getter) · Python, Docker, Next.js
-AI-powered CV-to-remote-job discovery and ranking application. [Live demo](https://ai-jobgetter.vercel.app/)
-- Parses uploaded PDF/DOCX CVs in memory without storing user profiles and ranks remote roles by skills, seniority, and work eligibility
-- Automated GitHub Actions ingestion pipeline refreshes job caches daily
-
-<details>
-<summary><b>More projects</b></summary>
-
-- [**IdentityForge**](https://github.com/Anekenonso/IdentityForge-Bot) (TypeScript, Sui, Walrus): verifiable cross-agent identity and memory reconstructed from a single Ed25519 delegate key, with 54/54 unit tests passing ([Live demo](https://identityforge.up.railway.app))
-- [**FixLoop**](https://github.com/Anekenonso/FixLoop) (Python, Neatlogs): gated autonomous bug-fixer that blocks pull requests unless the exact failing test passes cleanly
-- [**ScopeLock**](https://github.com/Anekenonso/ScopeLock) (Next.js, TypeScript, Zod, Vitest): deterministic scope-creep protection for freelance developers and software teams ([Live demo](https://scopelock-one.vercel.app))
-- [**WhoWasRight**](https://github.com/Anekenonso/WhoWasRight) (Node.js, TypeScript, PostgreSQL, Sui/Walrus): sports prediction journal with cryptographically immutable credibility tracking ([Live demo](https://whowasright.onrender.com))
-
-</details>
+**Available December 2026 for paid pilots:** a guardrail feature,
+escrow/verification flow, or analytics slice for your team — fixed scope,
+$1,500–$2,500, 50% upfront, live demo + repo handover in 3–5 days.
+Also: **agent red-team / guardrail audits, $750–$1,500**, 48–72 hours,
+written report with adversarial test evidence.
+→ okenwanonsokenneth@gmail.com · [LinkedIn](https://www.linkedin.com/in/okenwa-kenneth-nonso) · [X](https://x.com/symplyken) · [Superteam Earn](https://superteam.fun/earn/t/Symplyken)
 
 ---
 
-## Open-Source Contributions
+## Featured work
 
-Merged pull requests to external repositories in Stellar/Soroban DeFi, developer tooling, and systems:
+### [Basis](https://github.com/Anekenonso/Basis) — executable-basis radar for tokenized stocks
+What tokenized stocks on Solana really cost to exit, at size, before you buy:
+size-ladder Jupiter quotes checked against the US equity reference, unit
+quarantine for bad data, and wallet exit checks.
+**[Live app](https://basis-beryl.vercel.app)** · [Demo video](https://youtu.be/7E7yB6AsPk4)
+Submitted to Superteam × CoinGecko Long Tail (Dec 2026).
 
-| Project | Stack | What I contributed |
-|---|---|---|
-| [Smartdevs17 / stellarlend](https://github.com/Smartdevs17/stellarlend/pull/1837) | Rust (Soroban) | Implemented cross-pool collateral migration with deferred interest in lending contracts |
-| [StellarDevHub / Web3-Student-Lab](https://github.com/StellarDevHub/Web3-Student-Lab/pull/1992) | Rust (Soroban) | Implemented dynamic liquidation bonding curve and bad-debt socialization |
-| [StellarDevHub / soroban-playground](https://github.com/StellarDevHub/soroban-playground/pull/2143) | TypeScript, Rust | Fixed test compiler errors and integrated host diagnostic logging in the browser Soroban IDE |
-| [NFTopia-Foundation / nftopia-stellar](https://github.com/NFTopia-Foundation/nftopia-stellar/pull/776) | TypeScript, NestJS | Wired single-entry dead-letter queue (DLQ) retry action in the Stellar/Soroban admin |
-| [limitlessprojects / Go-Hybrid](https://github.com/limitlessprojects/Go-Hybrid/pull/374) | Go | Fixed ownership and sendability compiler check bypasses in wrapped move expressions |
+### [Half-Life](https://github.com/Anekenonso/Half-Life) — how long new tokens actually survive
+Kaplan–Meier survival analytics for newly launched Solana tokens: median
+lifetimes and survival curves instead of launch-day hype.
+**[Live app](https://halflife-protocol.vercel.app)** · [Demo video](https://youtu.be/Siz7Zh4Z1P4)
+Submitted to Superteam × CoinGecko Long Tail (Dec 2026).
 
-[All merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AAnekenonso+is%3Amerged+-user%3AAnekenonso)
+### [AgentVault](https://github.com/Anekenonso/AgentVault) — policy-enforced spending vault for AI agents
+Stellar Soroban vault where agent session keys hold zero funds and can only
+propose payments. The contract auto-executes strictly within hard on-chain
+caps to allowlisted merchants; anything else routes to a human approval
+queue, with an emergency kill switch. Red-team tested: 0 funds lost across
+50 adversarial attempts and 35 prompt-injection payloads (testnet).
+**[Live demo](https://agent-vault-bay.vercel.app)**
+
+### [veris](https://github.com/Anekenonso/veris) — escrow that releases on verified delivery
+Milestone escrow in Circle USDC: submitted deliverables are evaluated
+against the original acceptance criteria before funds release, with signed
+on-chain delivery-reputation events.
+**[Live demo](https://veris-eosin.vercel.app)**
+
+### [FixLoop](https://github.com/Anekenonso/FixLoop) — gated autonomous bug-fixer
+An AI bug-fixing agent behind a deterministic gatekeeper: a pull request
+opens only if the exact failing test now passes, the diff stays in source
+files within an 80-line limit, and no assertions are deleted. 0% false
+pull requests across 36 planted-bug trials.
+
+### [Sod Pay](https://github.com/Anekenonso/Sod-Pay) — confidential payment links
+Non-custodial private payment links on Tari Ootle: amounts stay shielded
+from public explorers until mutual reveal for accounting or audit.
+**[Live demo](https://sod-pay.vercel.app)**
 
 ---
 
-## Tech Stack
+## Open-source contributions
 
-**Primary languages:** TypeScript, Python, Node.js
-**Smart contracts & systems:** Rust (Soroban, Tari Ootle), Solidity
+**19 merged pull requests** to external repositories, including **9 substantive
+2026 Stellar/Soroban contributions** (lending contracts, liquidation curves,
+Soroban IDE tooling) — [see all merged PRs](https://github.com/pulls?q=is%3Apr+author%3AAnekenonso+is%3Amerged+-user%3AAnekenonso).
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Stellar_Soroban-000000?style=flat-square&logo=stellar&logoColor=white" alt="Stellar Soroban"/>
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum"/>
-</p>
+## Stack
 
----
+TypeScript · Python · Next.js · FastAPI · Rust (Soroban) · Solidity ·
+Solana data (CoinGecko/Jupiter) · Circle USDC · PostgreSQL · Docker ·
+GitHub Actions · Vitest/Pytest
 
-## Get in Touch
+## Get in touch
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/okenwa-kenneth-nonso"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/symplyKen"><img src="https://img.shields.io/badge/@symplyKen-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://drive.google.com/file/d/1H-2GwiTP2b2p-4V8PSK-W1RriqiPH2LU/view?usp=sharing"><img src="https://img.shields.io/badge/Download_CV-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"/></a>
-</p>
+- Email: okenwanonsokenneth@gmail.com
+- LinkedIn: https://www.linkedin.com/in/okenwa-kenneth-nonso
+- X: https://x.com/symplyken
+- Superteam Earn: https://superteam.fun/earn/t/Symplyken
+
+Based in Nigeria (WAT, UTC+1), working remote with international teams.
